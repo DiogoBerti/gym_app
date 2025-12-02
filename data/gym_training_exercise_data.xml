@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        
+        <!-- Exercícios de Peito -->
+        <record id="exercise_supino_reto" model="gym.training.exercise">
+            <field name="name">Supino Reto</field>
+            <field name="types">chest</field>
+            <field name="series">4</field>
+            <field name="repetitions">8-12</field>
+        </record>
+
+        <record id="exercise_supino_inclinado" model="gym.training.exercise">
+            <field name="name">Supino Inclinado</field>
+            <field name="types">chest</field>
+            <field name="series">4</field>
+            <field name="repetitions">8-12</field>
+        </record>
+
+        <record id="exercise_supino_declinado" model="gym.training.exercise">
+            <field name="name">Supino Declinado</field>
+            <field name="types">chest</field>
+            <field name="series">3</field>
+            <field name="repetitions">10-15</field>
+        </record>
+
+        <record id="exercise_crucifixo" model="gym.training.exercise">
+            <field name="name">Crucifixo</field>
+            <field name="types">chest</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_crucifixo_inclinado" model="gym.training.exercise">
+            <field name="name">Crucifixo Inclinado</field>
+            <field name="types">chest</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_crossover" model="gym.training.exercise">
+            <field name="name">Crossover</field>
+            <field name="types">chest</field>
+            <field name="series">3</field>
+            <field name="repetitions">15-20</field>
+        </record>
+
+        <!-- Exercícios de Costas -->
+        <record id="exercise_barra_fixa" model="gym.training.exercise">
+            <field name="name">Barra Fixa</field>
+            <field name="types">back</field>
+            <field name="series">4</field>
+            <field name="repetitions">6-10</field>
+        </record>
+
+        <record id="exercise_remada_curvada" model="gym.training.exercise">
+            <field name="name">Remada Curvada</field>
+            <field name="types">back</field>
+            <field name="series">4</field>
+            <field name="repetitions">8-12</field>
+        </record>
+
+        <record id="exercise_remada_alta" model="gym.training.exercise">
+            <field name="name">Remada Alta</field>
+            <field name="types">back</field>
+            <field name="series">3</field>
+            <field name="repetitions">10-15</field>
+        </record>
+
+        <record id="exercise_remada_baixa" model="gym.training.exercise">
+            <field name="name">Remada Baixa</field>
+            <field name="types">back</field>
+            <field name="series">4</field>
+            <field name="repetitions">10-12</field>
+        </record>
+
+        <record id="exercise_pulldown" model="gym.training.exercise">
+            <field name="name">Pulldown</field>
+            <field name="types">back</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_levantamento_terra" model="gym.training.exercise">
+            <field name="name">Levantamento Terra</field>
+            <field name="types">back</field>
+            <field name="series">4</field>
+            <field name="repetitions">6-8</field>
+        </record>
+
+        <!-- Exercícios de Ombros -->
+        <record id="exercise_desenvolvimento_militar" model="gym.training.exercise">
+            <field name="name">Desenvolvimento Militar</field>
+            <field name="types">shoulder</field>
+            <field name="series">4</field>
+            <field name="repetitions">8-12</field>
+        </record>
+
+        <record id="exercise_elevacao_lateral" model="gym.training.exercise">
+            <field name="name">Elevação Lateral</field>
+            <field name="types">shoulder</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_elevacao_frontal" model="gym.training.exercise">
+            <field name="name">Elevação Frontal</field>
+            <field name="types">shoulder</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_crucifixo_invertido" model="gym.training.exercise">
+            <field name="name">Crucifixo Invertido</field>
+            <field name="types">shoulder</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_encolhimento" model="gym.training.exercise">
+            <field name="name">Encolhimento</field>
+            <field name="types">shoulder</field>
+            <field name="series">3</field>
+            <field name="repetitions">15-20</field>
+        </record>
+
+        <!-- Exercícios de Braços -->
+        <record id="exercise_rosca_direta" model="gym.training.exercise">
+            <field name="name">Rosca Direta</field>
+            <field name="types">arm</field>
+            <field name="series">3</field>
+            <field name="repetitions">10-12</field>
+        </record>
+
+        <record id="exercise_rosca_alternada" model="gym.training.exercise">
+            <field name="name">Rosca Alternada</field>
+            <field name="types">arm</field>
+            <field name="series">3</field>
+            <field name="repetitions">10-12</field>
+        </record>
+
+        <record id="exercise_rosca_martelo" model="gym.training.exercise">
+            <field name="name">Rosca Martelo</field>
+            <field name="types">arm</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_rosca_scott" model="gym.training.exercise">
+            <field name="name">Rosca Scott</field>
+            <field name="types">arm</field>
+            <field name="series">3</field>
+            <field name="repetitions">10-12</field>
+        </record>
+
+        <record id="exercise_triceps_testa" model="gym.training.exercise">
+            <field name="name">Tríceps Testa</field>
+            <field name="types">arm</field>
+            <field name="series">3</field>
+            <field name="repetitions">10-12</field>
+        </record>
+
+        <record id="exercise_triceps_corda" model="gym.training.exercise">
+            <field name="name">Tríceps na Polia (Corda)</field>
+            <field name="types">arm</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_triceps_frances" model="gym.training.exercise">
+            <field name="name">Tríceps Francês</field>
+            <field name="types">arm</field>
+            <field name="series">3</field>
+            <field name="repetitions">10-12</field>
+        </record>
+
+        <record id="exercise_mergulho" model="gym.training.exercise">
+            <field name="name">Mergulho (Dips)</field>
+            <field name="types">arm</field>
+            <field name="series">3</field>
+            <field name="repetitions">8-12</field>
+        </record>
+
+        <!-- Exercícios de Pernas -->
+        <record id="exercise_agachamento_livre" model="gym.training.exercise">
+            <field name="name">Agachamento Livre</field>
+            <field name="types">leg</field>
+            <field name="series">4</field>
+            <field name="repetitions">8-12</field>
+        </record>
+
+        <record id="exercise_leg_press" model="gym.training.exercise">
+            <field name="name">Leg Press</field>
+            <field name="types">leg</field>
+            <field name="series">4</field>
+            <field name="repetitions">10-15</field>
+        </record>
+
+        <record id="exercise_cadeira_extensora" model="gym.training.exercise">
+            <field name="name">Cadeira Extensora</field>
+            <field name="types">leg</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_cadeira_flexora" model="gym.training.exercise">
+            <field name="name">Cadeira Flexora</field>
+            <field name="types">leg</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_stiff" model="gym.training.exercise">
+            <field name="name">Stiff</field>
+            <field name="types">leg</field>
+            <field name="series">4</field>
+            <field name="repetitions">10-12</field>
+        </record>
+
+        <record id="exercise_afundo" model="gym.training.exercise">
+            <field name="name">Afundo</field>
+            <field name="types">leg</field>
+            <field name="series">3</field>
+            <field name="repetitions">12-15</field>
+        </record>
+
+        <record id="exercise_panturrilha_em_pe" model="gym.training.exercise">
+            <field name="name">Panturrilha em Pé</field>
+            <field name="types">leg</field>
+            <field name="series">4</field>
+            <field name="repetitions">15-20</field>
+        </record>
+
+        <record id="exercise_panturrilha_sentado" model="gym.training.exercise">
+            <field name="name">Panturrilha Sentado</field>
+            <field name="types">leg</field>
+            <field name="series">3</field>
+            <field name="repetitions">15-20</field>
+        </record>
+
+        <record id="exercise_abdutor" model="gym.training.exercise">
+            <field name="name">Abdutora</field>
+            <field name="types">leg</field>
+            <field name="series">3</field>
+            <field name="repetitions">15-20</field>
+        </record>
+
+        <record id="exercise_adutor" model="gym.training.exercise">
+            <field name="name">Adutora</field>
+            <field name="types">leg</field>
+            <field name="series">3</field>
+            <field name="repetitions">15-20</field>
+        </record>
+
+        <!-- Exercícios de Cardio -->
+        <record id="exercise_esteira" model="gym.training.exercise">
+            <field name="name">Esteira</field>
+            <field name="types">cardio</field>
+            <field name="series">1</field>
+            <field name="repetitions">20-30min</field>
+        </record>
+
+        <record id="exercise_bicicleta" model="gym.training.exercise">
+            <field name="name">Bicicleta Ergométrica</field>
+            <field name="types">cardio</field>
+            <field name="series">1</field>
+            <field name="repetitions">20-30min</field>
+        </record>
+
+        <record id="exercise_eliptico" model="gym.training.exercise">
+            <field name="name">Elíptico</field>
+            <field name="types">cardio</field>
+            <field name="series">1</field>
+            <field name="repetitions">20-30min</field>
+        </record>
+
+        <record id="exercise_transport" model="gym.training.exercise">
+            <field name="name">Transport</field>
+            <field name="types">cardio</field>
+            <field name="series">1</field>
+            <field name="repetitions">15-20min</field>
+        </record>
+
+        <record id="exercise_pular_corda" model="gym.training.exercise">
+            <field name="name">Pular Corda</field>
+            <field name="types">cardio</field>
+            <field name="series">3</field>
+            <field name="repetitions">5min</field>
+        </record>
+
+    </data>
+</odoo>

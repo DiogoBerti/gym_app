@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Actions -->
+    <record id="action_gym_training" model="ir.actions.act_window">
+        <field name="name">Treinos</field>
+        <field name="res_model">gym.training</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Cadastre o primeiro treino
+            </p>
+        </field>
+    </record>
+
+    <!-- Menu Items -->
+    <menuitem id="menu_gym_training"
+              name="Treinos"
+              parent="menu_gym_root"
+              action="action_gym_training"
+              sequence="30"/>
+
+    <!-- Views -->
+    <record id="view_gym_training_tree" model="ir.ui.view">
+        <field name="name">gym.training.tree</field>
+        <field name="model">gym.training</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="plan_id"/>
+                <field name="active" widget="boolean_toggle"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_gym_training_form" model="ir.ui.view">
+        <field name="name">gym.training.form</field>
+        <field name="model">gym.training</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="plan_id"/>
+                        </group>
+                        <group>
+                            <field name="active"/>
+                            <field name="type"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Exercícios">
+                            <field name="exercises_ids" context="{'default_train_id': active_id}">
+                                <tree editable="bottom">
+                                    <field name="name"/>
+                                    <!-- <field name="types"/> -->
+                                    <field name="series"/>
+                                    <field name="repetitions"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Observações">
+                            <field name="notes"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+</odoo>

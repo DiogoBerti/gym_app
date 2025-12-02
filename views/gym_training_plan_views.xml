@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Actions -->
+    <record id="action_gym_training_plan" model="ir.actions.act_window">
+        <field name="name">Planos de Treino</field>
+        <field name="res_model">gym.training.plan</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Cadastre o primeiro plano de treino
+            </p>
+        </field>
+    </record>
+
+    <!-- Menu Items -->
+    <menuitem id="menu_gym_training_plan"
+              name="Planos de Treino"
+              parent="menu_gym_root"
+              action="action_gym_training_plan"
+              sequence="20"/>
+
+    <!-- Views -->
+    <record id="view_gym_training_plan_tree" model="ir.ui.view">
+        <field name="name">gym.training.plan.tree</field>
+        <field name="model">gym.training.plan</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="member_id"/>
+                <field name="data_inicio"/>
+                <field name="data_fim"/>
+                <field name="active" widget="boolean_toggle"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_gym_training_plan_form" model="ir.ui.view">
+        <field name="name">gym.training.plan.form</field>
+        <field name="model">gym.training.plan</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="member_id"/>
+                        </group>
+                        <group>
+                            <label for="data_inicio" string="Período do Treino"/>
+                            <div class="o_row">
+                                <field name="data_inicio" class="oe_inline"/>
+                                <span class="oe_inline"> até </span>
+                                <field name="data_fim" class="oe_inline"/>
+                            </div>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Treinos">
+                            <field name="trainings_ids" mode="kanban" context="{'default_plan_id': active_id}">
+                                <kanban>
+                                    <field name="name"/>
+                                    <field name="type"/>
+                                    <field name="active"/>
+                                    <templates>
+                                        <t t-name="kanban-box">
+                                            <div class="oe_kanban_card oe_kanban_global_click">
+                                                <div class="oe_kanban_content">
+                                                    <div class="o_kanban_record_top mb16">
+                                                        <strong class="o_kanban_record_title">
+                                                            <field name="name"/>
+                                                        </strong>
+                                                    </div>
+                                                    <div class="o_kanban_record_bottom">
+                                                        <div class="oe_kanban_bottom_left">
+                                                            <span class="badge badge-pill">
+                                                                <field name="type"/>
+                                                            </span>
+                                                        </div>
+                                                        <div class="oe_kanban_bottom_right">
+                                                            <field name="active" widget="boolean_toggle"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </t>
+                                    </templates>
+                                </kanban>
+                            </field>
+                        </page>
+                        <page string="Observações">
+                            <field name="notes"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+</odoo>

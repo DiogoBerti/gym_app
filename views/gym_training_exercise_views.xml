@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Actions -->
+    <record id="action_gym_training_exercise" model="ir.actions.act_window">
+        <field name="name">Exercícios</field>
+        <field name="res_model">gym.training.exercise</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Cadastre o primeiro exercício
+            </p>
+        </field>
+    </record>
+
+    <!-- Menu Items -->
+    <menuitem id="menu_gym_training_exercise"
+              name="Exercícios"
+              parent="menu_gym_root"
+              action="action_gym_training_exercise"
+              sequence="40"/>
+
+    <!-- Views -->
+    <record id="view_gym_training_exercise_tree" model="ir.ui.view">
+        <field name="name">gym.training.exercise.tree</field>
+        <field name="model">gym.training.exercise</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>                
+                <field name="types"/>
+                <field name="series"/>
+                <field name="repetitions"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_gym_training_exercise_form" model="ir.ui.view">
+        <field name="name">gym.training.exercise.form</field>
+        <field name="model">gym.training.exercise</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="train_id"/>
+                            <field name="series"/>
+                            <field name="repetitions"/>
+                        </group>
+                        <group>
+                            <field name="types"/>
+                        </group>
+                    </group>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+</odoo>

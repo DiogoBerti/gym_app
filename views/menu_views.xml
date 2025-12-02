@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Actions -->
+    <record id="action_gym_member" model="ir.actions.act_window">
+        <field name="name">Membros</field>
+        <field name="res_model">gym.member</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Cadastre o primeiro membro da academia
+            </p>
+        </field>
+    </record>
+
+    <!-- Menu Root -->
+    <menuitem id="menu_gym_root"
+              name="Academia"
+              sequence="10"
+              web_icon="gym_app,static/description/icon.png"/>
+
+    <!-- Menu Items -->
+    <!-- <menuitem id="menu_gym_members"
+              name="Membros"
+              parent="menu_gym_root"
+              action="action_gym_member"
+              sequence="99"/> -->
+
+    <!-- Views -->
+    <record id="view_gym_member_tree" model="ir.ui.view">
+        <field name="name">gym.member.tree</field>
+        <field name="model">gym.member</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="email"/>
+                <field name="phone"/>
+                <field name="registration_date"/>
+                <field name="active" widget="boolean_toggle"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_gym_member_form" model="ir.ui.view">
+        <field name="name">gym.member.form</field>
+        <field name="model">gym.member</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="email"/>
+                            <field name="phone"/>
+                        </group>
+                        <group>
+                            <field name="birth_date"/>
+                            <field name="registration_date"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Observações">
+                            <field name="notes"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+</odoo>
